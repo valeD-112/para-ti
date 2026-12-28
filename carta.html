@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XD que cursi</title>
+  <style>
+    :root {
+      --bg: #fff7f9;
+      --card: #ffffff;
+      --text: #2b2126;
+      --muted: #6e5a63;
+      --accent: #80082e;
+      --accent-soft: #db9aae;
+      --border: #ddc291;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #ffeef4, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      padding: 24px 16px 60px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; }
+    p.sub { margin: 0; color: var(--muted); }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .tab {
+      border: 1px solid var(--border);
+      background: var(--card);
+      padding: 12px;
+      border-radius: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text);
+    }
+    .tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .panel {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 12px 30px rgba(214, 90, 130, 0.08);
+    }
+    .panel.active { display: block; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+    .gallery img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .countdown {
+      text-align: center;
+      padding: 28px 16px;
+      background: var(--accent-soft);
+      border-radius: 16px;
+      margin: 12px 0;
+    }
+    .timer {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 10px 0;
+    }
+    .btn {
+      margin-top: 14px;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .letter-body { line-height: 1.7; white-space: pre-line; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Para ti, mi menso</h1>
+      <p class="sub">Hola, aprendi a programar, mentira, pero lo intente 😐 el amor nos vuelve pendejos? te amo siempre</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="2026">Carta 2026</button>
+      <button class="tab" data-tab="2027">Carta Año Nuevo</button>
+    </div>
+
+    <!-- CARTA 1 -->
+    <section class="panel active" id="panel-2026">
+      <h2>Gracias por este 2026</h2>
+      <div class="gallery">
+        <!-- FOTOS: guarda 3 fotos en la misma carpeta, llamadas foto1.jpg, foto2.jpg y foto3.jpg -->
+        <img src="foto1.jpg" alt="Recuerdo 1" />
+        <img src="foto2.jpg" alt="Recuerdo 2" />
+        <img src="foto3.jpg" alt="Recuerdo 3" />
+      </div>
+      <div class="letter-body">
+        Hola, bueno antes que nada quisiera agradecerte por darme un año lindo, nunca pensé que podríamos pasar de ser amigos a algo más, pero me alegra estar a tu lado, que me des la oportunidad de conocerte más y principalmente poder estar en tu vida, pq tú ya conformás un pedacito de la mía, mas que nada para agradecerte por cada cita, cada regalo, cada beso, cada vez que a pesar de que tienes tus problemas estas para mí, te amo muchísimo, me faltarían palabras para decirte lo mucho que te amo y lo agradecida que estoy con la vida y contigo de poder tenerte a mi lado como algo mas que mi amigo, no olvides nunca la increible persona que eres, el corazón tan lindo que tienes y mas que nada la fortaleza que tienes para todas tus cosas que se que te encantan llevarlas tu solito, no siempre hace falta, eres un hijo increible, y un amigo que siempre esta ahí para todo, y para mi, para mi eres mi todo, y no sabría como decirte de mas formas el amor que te tengo, eres mi lucecita del 2026. Te amo Daniel 💗
+      </div>
+    </section>
+
+    <!-- CARTA 2 -->
+    <section class="panel" id="panel-2027">
+      <h2>Carta de Año Nuevo</h2>
+      <div id="lock-box" class="countdown">
+        <div>Aún no es medianoche del 2027</div>
+        <div class="timer" id="timer">--:--:--:--</div>
+        <small id="target-label"></small>
+      </div>
+      <div id="new-year-letter" class="letter-body" style="display:none;">
+        Feliz año nuevo amor :D te amo mucho como dije en la otra carta xd, antes que nada, wacala que cursi, bueno, siguiendo con todo, te deseo un nuevo año lleno de bendiciones para ti y tu familia, que les pasen cosas bonitas y que logren cumplir todas sus metas y sea un año tranquilo, se que todo va a mejorar este año y te deseo siempre lo mejor. Bueno aún falta hablar muchas cosas, la verdad después de año nuevo nose que pase con lo que sea que seamos jajaj, pero si llegamos a seguir siendo pues salientes 🗣pues habrá muchas cosas que quiero hacer a tu lado, te amo mucho y lamento que por mis inseguridades y problemas se haya dañado la relación, a la final el afectado en todo esto fuiste tú y lamento mucho que sea así, pase lo que pase, que sepas que te amo mucho y que siempre te deseo lo mejor y que siempre estaré para ti. Feliz 2027 te amo 💗.
+      </div>
+   </section>
+  </div>
+
+  <script>
+    const unlockDate = new Date("2027-01-01T00:00:00");
+
+    const tabs = document.querySelectorAll(".tab");
+    const panels = {
+      "2026": document.getElementById("panel-2026"),
+      "2027": document.getElementById("panel-2027")
+    };
+
+    tabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        tabs.forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+        Object.values(panels).forEach(p => p.classList.remove("active"));
+        panels[tab.dataset.tab].classList.add("active");
+      });
+    });
+
+    const timerEl = document.getElementById("timer");
+    const lockBox = document.getElementById("lock-box");
+    const letterEl = document.getElementById("new-year-letter");
+    const targetLabel = document.getElementById("target-label");
+    targetLabel.textContent = "Se abre el: " + unlockDate.toLocaleString();
+
+    function updateCountdown() {
+      const diff = unlockDate - new Date();
+      if (diff <= 0) {
+        lockBox.style.display = "none";
+        letterEl.style.display = "block";
+        return;
+      }
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff / 3600000) % 24);
+      const m = Math.floor((diff / 60000) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+      timerEl.textContent = `${d}d ${String(h).padStart(2,"0")}h ${String(m).padStart(2,"0")}m ${String(s).padStart(2,"0")}s`;
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+<script src="extras.js"></script>
+</body>
+</html>
